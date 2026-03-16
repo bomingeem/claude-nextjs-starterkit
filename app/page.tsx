@@ -58,7 +58,7 @@ export default function Home() {
     <div className="min-h-screen bg-gradient-to-br from-background to-muted/30">
       {/* 헤더 */}
       <header className="border-b bg-background/80 backdrop-blur">
-        <div className="container mx-auto flex h-14 items-center justify-between px-4">
+        <div className="mx-auto flex h-14 w-full max-w-7xl items-center justify-between px-4">
           <div className="flex items-center gap-2">
             <div className="flex h-6 w-6 items-center justify-center rounded bg-primary text-xs font-bold text-primary-foreground">
               N
@@ -75,7 +75,7 @@ export default function Home() {
       </header>
 
       {/* 히어로 섹션 */}
-      <section className="container mx-auto px-4 py-24 text-center">
+      <section className="mx-auto w-full max-w-7xl px-4 py-24 text-center">
         <Badge variant="secondary" className="mb-4">
           v0.1.0 — Next.js v15 기반
         </Badge>
@@ -104,7 +104,7 @@ export default function Home() {
       </section>
 
       {/* 기능 카드 섹션 */}
-      <section className="container mx-auto px-4 pb-24">
+      <section className="mx-auto w-full max-w-7xl px-4 pb-24">
         <div className="grid gap-4 md:grid-cols-2 lg:grid-cols-3">
           {features.map((feature) => (
             <Card
